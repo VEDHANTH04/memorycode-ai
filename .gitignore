@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+*.db
+.pytest_cache/
+.coverage
+htmlcov/
+node_modules/
+dist/
+.vite/
+.DS_Store
+*.log
